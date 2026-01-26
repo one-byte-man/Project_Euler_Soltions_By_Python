@@ -1,4 +1,4 @@
-lines = [i.rstrip().split(" ") for i in open("NumbersofT17.txt",'r')]
+lines = [i.rstrip().split(" ") for i in open("Project_Euler_Soltions_By_Python\Solutions\Texts_Files\\numbersof18.txt",'r')]
 #lines.sort(key=len,reverse=True)
 def Sector(line):
     global lines

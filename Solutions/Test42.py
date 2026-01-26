@@ -3,7 +3,7 @@
 # Find number od triangle words in words.txt
 
 def main():
-    infile = read_file("words.txt")
+    infile = read_file("Project_Euler_Soltions_By_Python\Solutions\Texts_Files\words.txt")
     how_many = 0
     for word in infile: 
         if is_triangle(abc_position(word[1:-1].upper())):

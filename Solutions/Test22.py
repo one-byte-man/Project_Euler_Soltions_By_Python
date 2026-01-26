@@ -4,11 +4,11 @@ def Main():
     print(result)
 
 def ReadFile():
-    with open("names.txt") as file:
+    with open("Project_Euler_Soltions_By_Python\Solutions\Texts_Files\\names.txt") as file:
         infile = file.read()
         infile = infile.split(",")
         infile.sort()
-        print(infile)
+        # print(infile)
     return infile
 
 def SumLetter(name):
